@@ -1,11 +1,38 @@
 {
   "name": "@bakhshb/google-mcp-appkey",
   "version": "1.0.0",
-  "description": "Google MCP using app passwords (IMAP + CalDAV) — no OAuth needed",
+  "description": "Google MCP server using app passwords (IMAP + CalDAV) — no OAuth, no expiring tokens",
   "type": "module",
   "main": "index.mjs",
-  "bin": { "google-mcp-appkey": "index.mjs" },
-  "scripts": { "start": "node index.mjs" },
+  "bin": {
+    "google-mcp-appkey": "index.mjs"
+  },
+  "files": [
+    "index.mjs",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "start": "node index.mjs"
+  },
+  "keywords": [
+    "google",
+    "mcp",
+    "gmail",
+    "calendar",
+    "imap",
+    "caldav",
+    "app-password",
+    "no-oauth",
+    "ai",
+    "agent"
+  ],
+  "author": "Baraa Bakhsh",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://gitlab.labby.space/bakhshb/google-mcp-appkey.git"
+  },
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.12.1",
     "ical.js": "^1.5.0",

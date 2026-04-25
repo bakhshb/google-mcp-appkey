@@ -191,7 +191,7 @@ export GMAIL_APP_PASSWORD="xxxxxxxxxxxxxxxxxxxx"  # 16 chars, no spaces
 ## Development
 
 ```bash
-git clone https://github.com/bakhshb/google-mcp-appkey.git
+git clone https://gitlab.labby.space/bakhshb/google-mcp-appkey.git
 cd google-mcp-appkey
 npm install
 GMAIL_USER=you@gmail.com GMAIL_APP_PASSWORD=xxxx node index.mjs
@@ -203,4 +203,4 @@ MIT
 
 ## Author
 
-**Baraa Bakhsh** ([@bakhshb](https://github.com/bakhshb))
+**Baraa Bakhsh** ([GitLab](https://gitlab.labby.space/bakhshb))
