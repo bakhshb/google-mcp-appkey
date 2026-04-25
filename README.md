@@ -203,4 +203,4 @@ MIT
 
 ## Author
 
-**Baraa Bakhsh** ([GitLab](https://gitlab.labby.space/bakhshb))
+**Baraa Bakhsh** ([GitHub](https://github.com/bakhshb) | [GitLab](https://gitlab.labby.space/bakhshb))
