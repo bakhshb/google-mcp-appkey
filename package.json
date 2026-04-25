@@ -1,0 +1,16 @@
+{
+  "name": "@bakhshb/google-mcp-appkey",
+  "version": "1.0.0",
+  "description": "Google MCP using app passwords (IMAP + CalDAV) — no OAuth needed",
+  "type": "module",
+  "main": "index.mjs",
+  "bin": { "google-mcp-appkey": "index.mjs" },
+  "scripts": { "start": "node index.mjs" },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "ical.js": "^1.5.0",
+    "imapflow": "^1.0.186",
+    "nodemailer": "^6.10.1",
+    "zod": "^3.24.4"
+  }
+}
