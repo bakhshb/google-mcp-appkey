@@ -244,10 +244,20 @@ function parseICalDate(d) {
   return d;
 }
 
+function toCalDAVDate(isoOrCompact) {
+  if (!isoOrCompact) return null;
+  // Already compact format (YYYYMMDDTHHMMSSZ)
+  if (/^\d{8}T\d{6}Z?$/.test(isoOrCompact)) return isoOrCompact;
+  // ISO format with dashes/colons -> compact
+  const d = new Date(isoOrCompact);
+  if (isNaN(d.getTime())) return isoOrCompact; // fallback
+  return d.toISOString().replace(/[-:]/g, "").split(".")[0] + "Z";
+}
+
 async function listEvents(timeMin, timeMax, maxResults = 10) {
   // CalDAV REPORT request with time range
-  const timeRangeStart = timeMin || new Date().toISOString().replace(/[-:]/g, "").split(".")[0] + "Z";
-  const timeRangeEnd = timeMax || new Date(Date.now() + 7 * 24 * 60 * 60 * 1000).toISOString().replace(/[-:]/g, "").split(".")[0] + "Z";
+  const timeRangeStart = toCalDAVDate(timeMin) || new Date().toISOString().replace(/[-:]/g, "").split(".")[0] + "Z";
+  const timeRangeEnd = toCalDAVDate(timeMax) || new Date(Date.now() + 7 * 24 * 60 * 60 * 1000).toISOString().replace(/[-:]/g, "").split(".")[0] + "Z";
 
   const body = `<?xml version="1.0" encoding="utf-8" ?>
 <c:calendar-query xmlns:d="DAV:" xmlns:c="urn:ietf:params:xml:ns:caldav">

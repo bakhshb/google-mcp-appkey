@@ -1,6 +1,6 @@
 {
   "name": "@bakhshb/google-mcp-appkey",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Google MCP server using app passwords (IMAP + CalDAV) — no OAuth, no expiring tokens",
   "type": "module",
   "main": "index.mjs",
